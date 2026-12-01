@@ -31,8 +31,8 @@ A collection of academic, personal, and experimental projects exploring differen
 
 ### 📫 Connect With Me
 
-- LinkedIn: [Your LinkedIn URL]
-- Email: [Your professional email]
+- LinkedIn: https://www.linkedin.com/in/yash-mehendale-4097422bb
+- Email: yashmehendale05@gmail.com
 
 ---
 
